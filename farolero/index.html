@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farolero en Google Play</title>
+<meta property="og:title" content="Farolero, gratis en Google Play">
+<meta property="og:description" content="No disparas: encierras a las Sombras en un círculo de fuego.">
+<style>body{font-family:sans-serif;text-align:center;padding:3em 1em;background:#111;color:#eee}a{display:inline-block;padding:1em 1.5em;background:#E8A33D;color:#111;border-radius:8px;text-decoration:none;font-weight:bold}</style>
+</head>
+<body>
+<h1>Farolero</h1>
+<p>No disparas: encierras a las Sombras en un círculo de fuego.</p>
+<p><a id="play" href="https://play.google.com/store/apps/details?id=com.teckelsoft.farolero">Descargar gratis en Google Play</a></p>
+<script>
+// ?s=<red> identifica el origen en Play Console (adquisiciones por UTM)
+var s = (new URLSearchParams(location.search).get('s') || 'web').replace(/[^a-z0-9_-]/gi, '');
+var url = document.getElementById('play').href + '&referrer=' +
+  encodeURIComponent('utm_source=' + s + '&utm_medium=social&utm_campaign=farolero');
+document.getElementById('play').href = url;
+location.replace(url);
+</script>
+</body>
+</html>
